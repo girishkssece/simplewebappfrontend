@@ -1,0 +1,28 @@
+{
+  "name": "simplewebappfrontend",
+  "version": "1.0.0",
+  "description": "A clean, beginner-friendly **MERN (MongoDB, Express, React, Node.js)** full-stack web application structured as a monorepo with separate `backend/` (deployed to **Render**) and `frontend/` (deployed to **Vercel**).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/girishkssece/simplewebappfrontend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/girishkssece/simplewebappfrontend/issues"
+  },
+  "homepage": "https://github.com/girishkssece/simplewebappfrontend#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4",
+    "nodemon": "^3.1.14"
+  }
+}
