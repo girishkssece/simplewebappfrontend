@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit secrets to GitHub)
+.env
+.env.local
+.env.*.local
+
+# Production build output
+dist/
+build/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
