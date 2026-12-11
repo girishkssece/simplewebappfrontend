@@ -19,8 +19,9 @@ const allowedOrigins = (process.env.FRONTEND_URL || "http://localhost:5173")
 app.use(
   cors({
     origin: function (origin, callback) {
-      // Allow requests without an Origin header (Postman/curl)
-      if (!origin) return callback(null, true);
+      if (!origin) {
+        return callback(null, true);
+      }
 
       const normalizedOrigin = origin.replace(/\/+$/, "");
 
@@ -28,7 +29,9 @@ app.use(
         return callback(null, true);
       }
 
-      console.log("Blocked CORS origin:", origin);
+      console.log("Blocked origin:", origin);
+      console.log("Allowed origins:", allowedOrigins);
+
       return callback(null, false);
     },
     methods: ["GET", "POST", "PATCH", "PUT", "DELETE", "OPTIONS"],
